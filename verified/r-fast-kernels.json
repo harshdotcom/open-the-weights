@@ -1,0 +1,1 @@
+{"bb542e618526299c":{"stdout":"largest difference 0.000004\n","stderr":"","id":"fast-kernels"},"e2758dfe633db0cb":{"stdout":"plain  104 ms\nfast    14 ms\nlargest difference 0.0000008\n","stderr":"","id":"fast-kernels"}}

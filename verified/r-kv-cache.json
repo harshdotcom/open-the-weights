@@ -1,0 +1,1 @@
+{"6a2e384bd96f6b96":{"stdout":"same text: True\nin the cache of block 1: (1, 2, 46, 16)\n","stderr":"","id":"kv-cache"},"6ce3e7567e3da55a":{"stdout":"without a cache 624,750 reads, with a cache 1,499\n417 times fewer reads\n","stderr":"","id":"kv-cache"},"a4c6026c40e4deef":{"stdout":"largest difference: 0.000002\n","stderr":"","id":"kv-cache"}}

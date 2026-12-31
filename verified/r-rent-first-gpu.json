@@ -1,0 +1,1 @@
+{"0cd92b62f1bdf1ef":{"stdout":"training 0.46 h, rented 0.96 h\nGPU $0.66, disk $0.01, plan for $1.35\n","stderr":"","id":"rent-first-gpu"},"dc7fdb5e34b5a2d1":{"stdout":"never stopped        0.7085\nweights + optimiser  0.7085\nweights only         0.7382\n","stderr":"","id":"rent-first-gpu"}}

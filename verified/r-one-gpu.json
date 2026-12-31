@@ -1,0 +1,1 @@
+{"e86ed920941c0856":{"stdout":"weights 16.4 + engine 1.5 + cache 24.2 = 42.1 GB\nwith 8-bit weights: 33.9 GB\n","stderr":"","id":"one-gpu"},"fbe24a60675ae20c":{"stdout":"16-bit weights 16.4 GB, room  6.1 GB,  41,504 tokens,  5.1 users of 8,192\n8-bit  weights  8.2 GB, room 14.3 GB,  97,046 tokens, 11.8 users of 8,192\n","stderr":"","id":"one-gpu"}}

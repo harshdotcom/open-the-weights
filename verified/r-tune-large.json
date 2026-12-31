@@ -1,0 +1,1 @@
+{"66d9deb9727771fe":{"stdout":"all weights, BF16:  564 GB in total\nLoRA, base BF16:    144 GB in total\nQLoRA:               41 GB in total\n+ 2.7 GB on each GPU for the inputs of the blocks\nLoRA over 2 GPUs: 75 GB on each\nLoRA over 4 GPUs: 39 GB on each\nLoRA over 8 GPUs: 21 GB on each\n","stderr":"","id":"tune-large"}}

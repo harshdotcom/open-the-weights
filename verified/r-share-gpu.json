@@ -1,0 +1,1 @@
+{"eae8340c4da71f6d":{"stdout":"one by one: ready at [100, 200, 300, 310] ms, average 228\ntake turns: ready at [300, 305, 310, 40] ms, average 239\n","stderr":"","id":"share-gpu"},"fd37c90cf7d6e1f9":{"stdout":" 9 GB -> 1g.10gb\n17 GB -> 1g.20gb\n38 GB -> 3g.40gb\ntogether 5 of 7 parts and 70 of 80 GB\n","stderr":"","id":"share-gpu"}}

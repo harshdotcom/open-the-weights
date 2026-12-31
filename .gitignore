@@ -1,0 +1,9 @@
+dist/
+dist-single/
+node_modules/
+.DS_Store
+.venv/
+__pycache__/
+# working notes, not part of the course
+research/
+OUTLINE.md

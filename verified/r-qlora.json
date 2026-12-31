@@ -1,0 +1,1 @@
+{"3599a0d4166d7fd9":{"stdout":"[-1.0, -0.7, -0.53, -0.39, -0.28, -0.18, -0.09, 0.0, 0.08, 0.16, 0.25, 0.34, 0.44, 0.56, 0.72, 1.0]\naverage weight 0.0870\naverage error, even steps 0.0090\naverage error, NF4        0.0077\n","stderr":"","id":"qlora"},"f905d07d27969fb0":{"stdout":"loss 4.50 -> 0.03\nright on people it trained on: 98%\n","stderr":"","id":"qlora"}}

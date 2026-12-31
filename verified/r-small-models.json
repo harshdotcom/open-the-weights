@@ -1,0 +1,1 @@
+{"e8b644c47bff38fb":{"stdout":"Qwen3.5-0.8B  8 GB: 16 bits | 16 GB: 16 bits | 24 GB: 16 bits\nSmolLM3-3B    8 GB: 16 bits | 16 GB: 16 bits | 24 GB: 16 bits\nQwen3.5-4B    8 GB: 8 bits | 16 GB: 16 bits | 24 GB: 16 bits\nGemma 4 E4B   8 GB: 4 bits | 16 GB: 8 bits | 24 GB: 16 bits\nQwen3.5-9B    8 GB: 4 bits | 16 GB: 8 bits | 24 GB: 8 bits\n","stderr":"","id":"small-models"}}

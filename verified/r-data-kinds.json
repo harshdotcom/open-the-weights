@@ -1,0 +1,1 @@
+{"4683ffd3fb449fd2":{"stdout":"NOT READY, fields: answer, question\nplain text -> SFT, every word is learned\n","stderr":"","id":"data-kinds"},"51f6efa0b679b0af":{"stdout":"question and answer -> SFT\npreference pair -> DPO\n","stderr":"","id":"data-kinds"}}

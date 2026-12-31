@@ -1,0 +1,1 @@
+{"c350f0c9ba3a0886":{"stdout":"gpt-oss-120b           1 x H100 or   1 x H200 or   1 x B300\nDeepSeek-V4.1-Flash    8 x H100 or   5 x H200 or   3 x B300\nGLM-5.4               12 x H100 or   7 x H200 or   4 x B300\nMistral-Large-4       16 x H100 or   9 x H200 or   5 x B300\nKimi-K3.1-Pro         23 x H100 or  14 x H200 or   7 x B300\n","stderr":"","id":"large-models"}}

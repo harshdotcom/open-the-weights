@@ -1,0 +1,1 @@
+{"8e88d897a494474f":{"stdout":"PyTorch: slope of w -8.0  slope of b -4.0\nthe last note it took: PowBackward0\n","stderr":"","id":"backprop"},"afb68d00a2b8ac2b":{"stdout":"value 8.0  slope 12.0  expected 12.0\n","stderr":"","id":"backprop"},"ef516363559a0adb":{"stdout":"loss 4.0  slope of w -8.0  slope of b -4.0\n","stderr":"","id":"backprop"}}

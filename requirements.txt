@@ -1,0 +1,12 @@
+# what the examples of the course were run with, on Python 3.13
+torch==2.16.0
+numpy==2.6.0
+safetensors==0.8.0
+tokenizers==0.23.3
+transformers==5.27.1
+peft==0.22.0
+trl==1.21.0
+datasets==5.2.0
+accelerate==1.16.0
+gguf==0.19.0
+llama-cpp-python==0.3.38
